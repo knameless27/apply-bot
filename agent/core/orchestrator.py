@@ -478,6 +478,7 @@ class Orchestrator:
         state: RunState,
     ) -> None:
         app = Application(job_offer_id=offer.id, platform=offer.source)
+        cv_path: Optional[Path] = None
         try:
             # Generate tailored CV
             if ai_ok:
@@ -552,11 +553,21 @@ class Orchestrator:
                 app.error_message = result.get("message", "unknown error")
                 state.report.total_failed += 1
                 log.warning("✗ Failed to apply to %s: %s", offer.title, result.get("message"))
+                state.set_action(f"Falló postulación: {app.error_message}", f"{offer.title} @ {offer.company}")
 
         except Exception as exc:
             app.status = ApplicationStatus.FAILED
             app.error_message = str(exc)
             state.report.total_failed += 1
             log.error("Error processing offer %s: %s", offer.url, exc)
+            state.set_action(f"Falló postulación: {app.error_message}", f"{offer.title} @ {offer.company}")
         finally:
+            if app.status in (ApplicationStatus.FAILED, ApplicationStatus.CAPTCHA) and cv_path:
+                try:
+                    cv_path.unlink(missing_ok=True)
+                    app.cv_path = None
+                    log.info("Removed generated CV after failed application: %s", cv_path)
+                except OSError as exc:
+                    log.warning("Could not remove generated CV %s: %s", cv_path, exc)
+                    state.report.errors.append(f"Could not remove generated CV for {offer.title}: {exc}")
             await self.db.save_application(app)

@@ -9,6 +9,7 @@ import hashlib
 import logging
 import re
 import unicodedata
+from pathlib import Path
 from typing import Optional
 
 from playwright.async_api import Page, TimeoutError as PWTimeout
@@ -319,7 +320,9 @@ class LinkedInScraper(BaseScraper):
                 # Upload CV if file input is present
                 file_input = await page.query_selector('input[type="file"]')
                 if file_input:
-                    await file_input.set_input_files(cv_path)
+                    # Always attach the per-offer file passed by the orchestrator,
+                    # rather than relying on LinkedIn's previously saved resume.
+                    await file_input.set_input_files(str(Path(cv_path).resolve()))
                     await asyncio.sleep(1)
 
                 # The dialog keeps semantic roles, while LinkedIn frequently
@@ -394,6 +397,22 @@ class LinkedInScraper(BaseScraper):
                     # Review is LinkedIn's final continuation step before submit.
                     await asyncio.sleep(2.5)
                 else:
+                    # Some LinkedIn layouts expose Review outside the form root.
+                    # Treat it as a continuation when no Next/Continue control exists.
+                    review_btn = await _first_visible(
+                        page,
+                        (
+                            'button[aria-label*="Review" i]',
+                            'button[aria-label*="Revisar" i]',
+                            'button:has-text("Review")',
+                            'button:has-text("Revisar")',
+                        ),
+                    )
+                    if review_btn:
+                        await review_btn.click()
+                        await asyncio.sleep(2.5)
+                        continue
+
                     # Fallback to an accessible primary button in the dialog.
                     primary = await _first_visible(
                         form,
