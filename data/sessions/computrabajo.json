@@ -1,0 +1,715 @@
+{
+  "cookies": [
+    {
+      "name": "ASP.NET_SessionId",
+      "value": "q4frhmwymwh5m0pgfmoyksve",
+      "domain": "www.computrabajo.com.co",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ct_consent",
+      "value": "1",
+      "domain": ".co.computrabajo.com",
+      "path": "/",
+      "expires": 1828303324,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ut",
+      "value": "33CB8BD91F31D6A77B610FB7F5EA8030C8E40B1DDE76ACE944D4FDB03381D8CA221526116AA4D1C5",
+      "domain": ".co.computrabajo.com",
+      "path": "/",
+      "expires": 1828303324.951023,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ASP.NET_SessionId",
+      "value": "hycmfuexvp2gcfrc3rufgdao",
+      "domain": "candidato.co.computrabajo.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_pprv",
+      "value": "eyJjb25zZW50Ijp7IjAiOnsibW9kZSI6Im9wdC1pbiJ9LCIxIjp7Im1vZGUiOiJvcHQtaW4ifSwiMiI6eyJtb2RlIjoib3B0LWluIn0sIjMiOnsibW9kZSI6Im9wdC1pbiJ9LCI0Ijp7Im1vZGUiOiJvcHQtaW4ifSwiNSI6eyJtb2RlIjoib3B0LWluIn0sIjYiOnsibW9kZSI6Im9wdC1pbiJ9LCI3Ijp7Im1vZGUiOiJvcHQtaW4ifX0sInB1cnBvc2VzIjpudWxsLCJfdCI6Im5kM25zeWd6fG14Zjh2aDR6In0%3D",
+      "domain": ".computrabajo.com",
+      "path": "/",
+      "expires": 1830895325,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_pcid",
+      "value": "%7B%22browserId%22%3A%22mxf8vh4xr06294z4%22%2C%22_t%22%3A%22nd3nsyh1%7Cmxf8vh51%22%7D",
+      "domain": ".computrabajo.com",
+      "path": "/",
+      "expires": 1830895325,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_pctx",
+      "value": "%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXSwH18ylWAZiQQAngAsAjAB8AtgA8AZgA4AbuICskkAF8gA",
+      "domain": ".computrabajo.com",
+      "path": "/",
+      "expires": 1830895325,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CLID",
+      "value": "59138a1201924c5e8b95e5b7a624193a.20261208.20271208",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1828303325.463493,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "q39zhi%5E2%5Egbt%5E0%5E2533",
+      "domain": ".computrabajo.com",
+      "path": "/",
+      "expires": 1828303325,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1796767325980,\"i_b\":\"WIsWHOgu/RBnOYTpIPEJVQ4B+4ngHiLNVfS7oPoJqOU\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1796767325980}",
+      "domain": ".co.computrabajo.com",
+      "path": "/",
+      "expires": 1812319325,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "19582F5763E060C92D6D377E62E161D9",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1830463327.862927,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1797372127.862976,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "19582F5763E060C92D6D377E62E161D9",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1830463327.862987,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SM",
+      "value": "C",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "19582F5763E060C92D6D377E62E161D9",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1830463326.983963,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1797372126.984002,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ANONCHK",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1796767926.984024,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lout",
+      "value": "true",
+      "domain": ".computrabajo.com",
+      "path": "/",
+      "expires": 1796853738.801238,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "OTZ",
+      "value": "8907722_76_76__76_",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1799359340,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "NID",
+      "value": "Ct4CCAESkAIBktb8T4qmAz-KGLY_CRP_5jsexEDm44cAOLhjQdozqoMz2rUhrJ4pINzjng6E867SbKtn8gHWlJMcCsBeacONANcOghWGJG2ow2tEY1Nc7ntYABRmBDGsp7kUTVd41zlZc-KBbNm9N4mYP-ajEUPb2oWkIHgkeLrKYhbXp05VEXG-JHCa9vaSK_bPYj9KfTeSeNxWqphhaICPtMsgAHrQK4hKm_ThkuL76QYs3yxzcfWD-rW55FUtk87tu9tq8AyvvHWVLwo9gVwbNvQrYnGCEXFB4flLtFwW_ccUVXC8afX0kD3iJnPgESqZcqgY1THXacAVVF66NiWZkeYyjkoucJgafsqyAzuV4NH96qn6pCgBMkUBRtaOH7aAG6kaW_rW-N-F98sA0F8wdfgPC5BwsSd3bfuGOdY72hNPDOvytBbJjJMCP4MNDm7lynrShjh_WPzqVVqTjA0",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1812578540.903336,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SID",
+      "value": "g.a000Fgn1S5EW_pKAyW5hibF--j1H3aHsj_mcLNRmid4g9u0Ar4LQb6I6gWRdS03BBful_vq5HAACgYKAcoSARMSFQHGX2Mi5ouOXYmrreKsADWuORVTuRoVAUF8yKrxEderglL0Oz6Je8H1_15j0076",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327377.903414,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSID",
+      "value": "g.a000Fgn1S5EW_pKAyW5hibF--j1H3aHsj_mcLNRmid4g9u0Ar4LQp41VMSzH1jzYTGH41wTjDAACgYKAQUSARMSFQHGX2Mi_G3CrFrZ4YSsyfiJK7MZoRoVAUF8yKouIa7T_AyDKl4JRqhh5Zfv0076",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327377.903437,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSID",
+      "value": "g.a000Fgn1S5EW_pKAyW5hibF--j1H3aHsj_mcLNRmid4g9u0Ar4LQwaPKVB23L8694TniIO9iHwACgYKAXISARMSFQHGX2MiVwy5C9bfF9hv_EpfrCzxexoVAUF8yKrtqTm5HN9eedJYYSwHauk80076",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327377.903457,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "HSID",
+      "value": "A9MB8UHy9HLtTv4I6",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327377.903525,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SSID",
+      "value": "AJCI1fWUTeYL6waDN",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327377.903539,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "APISID",
+      "value": "TI-6JqBWu7sFU8H_/A_vHCcEU6uRX-1J6q",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327377.903552,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SAPISID",
+      "value": "ShA1laW6dOMS7964/AfKXlnS9aeZXOD3JT",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327377.903575,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PAPISID",
+      "value": "ShA1laW6dOMS7964/AfKXlnS9aeZXOD3JT",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327377.903595,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PAPISID",
+      "value": "ShA1laW6dOMS7964/AfKXlnS9aeZXOD3JT",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327377.903613,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__Host-GAPS",
+      "value": "1:AruY5j7FF40uZAl0K7jiJdwk2ge8FqRVGMI_nTu3-VjtkFREfQnm1zM_piDpCFcIK8oldlU66WeTHW-1_dfyFT4c8OP7iw:o_FrfDBlzLHoo0CT",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327377.903652,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SMSV",
+      "value": "ADHTe-BRfc7phsS4tlLuFgwtJ5H4KGNTDZG95h5YacScQLFCbzqR9LMDvRoG1jL01Fz5qIy5F5VTRjbKbqGiGFqGbS_DYYoH8uiNoVLKStdox5c7OSJf58Q",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327377.903679,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LSID",
+      "value": "s.CO|s.youtube:g.a000Fgn1SyURazSIaxrAeL88tHDQbeM46_CCcvjh7OUSUKo_EFW77Sq1wLyHGFEm_5sLmZjfAwACgYKAeoSARMSFQHGX2MipgwZh1mxL7WPyejySXgR5hoVAUF8yKrPkFwfNN-zfgBFuYgdly700076",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327378.106931,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-1PLSID",
+      "value": "s.CO|s.youtube:g.a000Fgn1SyURazSIaxrAeL88tHDQbeM46_CCcvjh7OUSUKo_EFW7HXlWr7FyJKvh2pbKgsISDQACgYKAQsSARMSFQHGX2MigaEVtkkTcBN1jKt0skDqBhoVAUF8yKo6ZJKUmPXwREvVBHhY7cYV0076",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327378.107017,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-3PLSID",
+      "value": "s.CO|s.youtube:g.a000Fgn1SyURazSIaxrAeL88tHDQbeM46_CCcvjh7OUSUKo_EFW7wM4s77wLlmJnLi5cCoa5BgACgYKAcESARMSFQHGX2Miw47ly4d5BZBK9A-QR12AXhoVAUF8yKpIr6mMsX_XFeW4O6oAnbBe0076",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327378.107065,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ACCOUNT_CHOOSER",
+      "value": "AFx_qI6OvqxkMfbw1RV5uTIZ3er1jhangJ1T9R6qJXBnws6WXUet50Nmm3Vnf9kfcWp4u8rRtVEKrHXuxB5O5RsbACdgRvAsYf0_S30CHqO2mL7D3npvNSh4vEtzGWSV3OTxc8vM1I8k",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327378.107101,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSIDTS",
+      "value": "sidts-CjUBHe78gU6-awBJ4mJSj98mFTFhFJI6mGv5rVgr0Aw_Y_gYzcdiUtAntcfojYI48bYgRjglGhAA",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1828303378.305026,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSIDTS",
+      "value": "sidts-CjUBHe78gU6-awBJ4mJSj98mFTFhFJI6mGv5rVgr0Aw_Y_gYzcdiUtAntcfojYI48bYgRjglGhAA",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1828303378.305111,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "HSID",
+      "value": "AA2l9vdk5bCmOE8fb",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327378.305143,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SSID",
+      "value": "A423H150o3gUzwohb",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327378.30517,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "APISID",
+      "value": "TI-6JqBWu7sFU8H_/A_vHCcEU6uRX-1J6q",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327378.305196,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SAPISID",
+      "value": "ShA1laW6dOMS7964/AfKXlnS9aeZXOD3JT",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327378.305221,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PAPISID",
+      "value": "ShA1laW6dOMS7964/AfKXlnS9aeZXOD3JT",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327378.305255,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PAPISID",
+      "value": "ShA1laW6dOMS7964/AfKXlnS9aeZXOD3JT",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327378.305281,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SID",
+      "value": "g.a000Fgn1S5EW_pKAyW5hibF--j1H3aHsj_mcLNRmid4g9u0Ar4LQb6I6gWRdS03BBful_vq5HAACgYKAcoSARMSFQHGX2Mi5ouOXYmrreKsADWuORVTuRoVAUF8yKrxEderglL0Oz6Je8H1_15j0076",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327378.305307,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSID",
+      "value": "g.a000Fgn1S5EW_pKAyW5hibF--j1H3aHsj_mcLNRmid4g9u0Ar4LQp41VMSzH1jzYTGH41wTjDAACgYKAQUSARMSFQHGX2Mi_G3CrFrZ4YSsyfiJK7MZoRoVAUF8yKouIa7T_AyDKl4JRqhh5Zfv0076",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327378.305332,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSID",
+      "value": "g.a000Fgn1S5EW_pKAyW5hibF--j1H3aHsj_mcLNRmid4g9u0Ar4LQwaPKVB23L8694TniIO9iHwACgYKAXISARMSFQHGX2MiVwy5C9bfF9hv_EpfrCzxexoVAUF8yKrtqTm5HN9eedJYYSwHauk80076",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327378.305359,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "HSID",
+      "value": "AA2l9vdk5bCmOE8fb",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327378.518696,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SSID",
+      "value": "A423H150o3gUzwohb",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327378.518785,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "APISID",
+      "value": "TI-6JqBWu7sFU8H_/A_vHCcEU6uRX-1J6q",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327378.518816,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SAPISID",
+      "value": "ShA1laW6dOMS7964/AfKXlnS9aeZXOD3JT",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327378.518843,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PAPISID",
+      "value": "ShA1laW6dOMS7964/AfKXlnS9aeZXOD3JT",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327378.518868,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PAPISID",
+      "value": "ShA1laW6dOMS7964/AfKXlnS9aeZXOD3JT",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327378.518893,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "NID",
+      "value": "CusBCAESnQEBktb8TzmApz58QxPJpRQubhanQttV90nH44tG_OQfUe0H16bK_0V5BTWjFD_vrKcdOOWjbLIxS-taMB9KNHP3Q0guWHJy2Y3mCC2l_RZezASrhON3QjDZkEW8MwdgKTGqoZwcPB6ciMMbJb_3vfp8cpvKkBhWoo-lqFD45ECsH_dekd6w7w7BzhYMPgtF4ch5iFw__8Yi52xKyHxHKAEyRQFG1o4fWszWTei8sPy56BM62Lo2CRKrk1GeOD89M2zUk2m--prJHkvTsJHLveHLwcncavjLZd58IOFiunyR97ojUHIDDg",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1812578578.518918,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SID",
+      "value": "g.a000Fgn1S5EW_pKAyW5hibF--j1H3aHsj_mcLNRmid4g9u0Ar4LQb6I6gWRdS03BBful_vq5HAACgYKAcoSARMSFQHGX2Mi5ouOXYmrreKsADWuORVTuRoVAUF8yKrxEderglL0Oz6Je8H1_15j0076",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327378.518946,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSID",
+      "value": "g.a000Fgn1S5EW_pKAyW5hibF--j1H3aHsj_mcLNRmid4g9u0Ar4LQp41VMSzH1jzYTGH41wTjDAACgYKAQUSARMSFQHGX2Mi_G3CrFrZ4YSsyfiJK7MZoRoVAUF8yKouIa7T_AyDKl4JRqhh5Zfv0076",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327378.518973,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSID",
+      "value": "g.a000Fgn1S5EW_pKAyW5hibF--j1H3aHsj_mcLNRmid4g9u0Ar4LQwaPKVB23L8694TniIO9iHwACgYKAXISARMSFQHGX2MiVwy5C9bfF9hv_EpfrCzxexoVAUF8yKrtqTm5HN9eedJYYSwHauk80076",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327378.519,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "idsrv.session",
+      "value": "843F4DB97F713A93EA435F4A00E9E8B1",
+      "domain": "secure.computrabajo.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AWSALB",
+      "value": "WF3CbktyKx2XUZLxzX0P1eotOxnc11gHBa4VTR462bxoS9jT53ICr44I8zclMQYDrC0a2iRE8lg0GUHl82NEL3C9lXUWBgpcwzKtvOCrE/ln9GJ4tlhfi7VhMTyA",
+      "domain": "secure.computrabajo.com",
+      "path": "/",
+      "expires": 1797372187.876057,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBCORS",
+      "value": "WF3CbktyKx2XUZLxzX0P1eotOxnc11gHBa4VTR462bxoS9jT53ICr44I8zclMQYDrC0a2iRE8lg0GUHl82NEL3C9lXUWBgpcwzKtvOCrE/ln9GJ4tlhfi7VhMTyA",
+      "domain": "secure.computrabajo.com",
+      "path": "/",
+      "expires": 1797372187.876241,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "idsrv",
+      "value": "CfDJ8Kk0RlPeD3dEoeuWwM2V3fz5-AAgsH617T4iT361LxB2rdLC7Rs-yfMJIFAoLkXZax4k91ydv6_zJ9hx21TqyzpKkfcSXbqU1wSL2QoW7ChOA2fwyJNIBQRM8gZfLTR8L-hq_i-t5fPRqFk0g2sO0B-mjbEFY-KRDFBuystrVbc3KYW9ul7at1A-JAj4Gn4KsFlQR4qr7gxV-84X5GuhDvP4LrTRuN-CkHxgBhptM3mBYpDb3ROnVE6BybOvo4ybJakPW_2cfedIFOw-z4mtkJC6UXaLNe3Goskdoma7r5mE_UTqSk7J2H-Q0ebAvHWOVhoiy79EgdFBZMAfWF0Xy-ALuaj5Q-ZaZs1rK2d4KOqEVmTypoYdyFldGqdVBBsfZE0WvHv1_thq_h564vW7hLiTEFKdNGfOKr_6MFO4B2GhoCp7uiNNYsOaODoCbE_sB8oJYb0UCTsEDVBbYGSTJc11kLDOYX2xWUUQmSLTdmW0z_TAqAg-NTgBgb8i1Ee7q0tKwj14PRHEq0ui4h_fZeGBpkwbYcn4ZSc67mxfD5_NJs9a7xf489U5_-22Bd2tesRpBCcpES8GZrW2KygZh-P8x3Q2QSzue3M37oTA4cGDKKUA05TsjXnsivXvV9G_5n5G2Y47jxzQ7C4epscSsIe--IJiVa9G60mI6gFYspE9jjLjrtIyUbfaSFCR5Zf4lb-woUcs6QqczUcYnq1yP4nvaeWSXo5iyrLetrZyXp04TROVpjhcpL_RKU5rBODezuy_2MWdOEQvX4ObI8JE891M-2GUJ-dEIowsQuH_kKRSph5Tlp-LL0r0-np40r_NqpPe_ii1aEUiyDl1X3aGAjMYGXKjwwOD5mhaqZTNqwe0vyCRyVeC7hBt56p0gPbz5I1DTqJJvgmDj0AvDS9mbVURF1g4g9lxzN8PByBqGpS0mxkWPSEsimZjcRa3bWsyztzBuH0u3d0ENB5bCj_X7aPt13txkFC5z4CW5h-t_ekd1igvl4Qabc59JMgHqEdm_4xfyXMtpxl6emmiUZ5rfuKpI8G06OTG1s3kkKFqW7BIchl5oGDLXbxqhZM3LOiUPlaS6Tu1bH4JFqft9Nt5tUkzluKFx-ENMl_l4U0huL2wJCtucl0ymTitvoqRdJk2CgLyEA6kmidrspphTOzzaaA",
+      "domain": "secure.computrabajo.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SIDCC",
+      "value": "APD_SKHpmC04-pTas6OI95yukuct_cpPkRqHJE8maBgCcF6ERcwMeC8SoU8TuwG6rkJcLF6s",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1828303388.020966,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSIDCC",
+      "value": "APD_SKHMEbJIqi0_O-Y4wKABXjCAh-yAsfk381ISHi3CevdIekasDvJW_PiNGfCiZsfIr47eEQ",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1828303388.021042,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSIDCC",
+      "value": "APD_SKGChu35cfPcsA9Hbt9VKDpLcCcSuc5IIFz0uGwGk_hoERIQJMMmTadDh5dpt-3DYSlG",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1828303388.02106,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AspNet.SharedCookie",
+      "value": "4v2i5nFu4DqTK3-twUuFokCKMGTYOIggCkfYyr8gLn8rZjq7BqZRqWXN0uvhz4HdxIHobSGRkD6hMyKshR1o3_AN6d3fTdxLrd66qf46bP7bpd0rt_ZeCE14u5uJmZ9KtSM13qPdCBt5ZnusPsVxLJ6qFTrp0e_HWQD2NBWEYRTxRZg9_YKRGpd_6egH0-1np7JpxtIz3htCNOa2mY6AjUxjIN8VWoyBgErAn-zEW85HXbK8D6Xo1Z2HKzkWn1TnK04hkqQ7If0hkwxRqiDptrygYcpdolqix-jZdJFCxHmY6aYxq0rz2ZqFtOUBU1pQNCAsC8Nrk4wJip49qhu_Fkuwa_WBirO9a9vD89Ouuop_rmgn_efM88nddxEZU97p7-57Wvv7orISUjf-D__XOd3Tv0qHIVMAM0rza5oEpUxaZ6KZrxvMsBliEpqPSGe3YAXlAvb344tVUm0e46EWANWS2AQqiWTAel54B5XqZiJzj2Sm54LRXSH3KpACW4mccbRBaN4KdqJbQACh5BpNyvrlI_oN6TS0MGNKbSjuPVh8NnQ9qKOCj8zCvKubtixTA4WnvvDhWfOKK01ph34B_EYIBmsqLJYL-kTnqyNMlQERKO6fCHI1t4RgkzLHeQwnxvfjRc_SRgL4dbwWHv25EVAWFxLesA-GSxiAjSATmONLEZheejpRnpGQoNMc5EpR7fxvhTUT2c5gNsMh29DED1VHPsRqiyjRdwltXe0WL2GBH9zL58Hbevz_JsdW4TrfjK66ju_NMJjTgrNGCnc-KneAIEtB6-erIFS6DZzdMJLRR27vCBhaOSKhQBwUzU2Uql3KeYAg0SXV9mgibJx8LO9NTiwOkGnNNfD58MUbT3WQJcPOoRfkXU6XvxqqoUoZ6tsEnPSBz-g7q2YCTihfe2eAQttRGnFRjJ95xCQ6lFJDlP_8wGf3hItDr9UtBgfd9uwqL1_Nn7sA93D6p3ENJhgktZ3NhN4LMuYClPXdtuNx4AieDp35PBg0H1am9vp4kg7bFZwUxNI2sC0JurbOsJ2piuFrk7nv6jmHM8NFb0z2V-19yR9quG9xi8SDpOln5wcXjxxWWtN-ALxaxBLZlM3ji0LkCPUOSv6SwLZl6vnMaFMZ0FF9upmRkGwpfRKuyaRZ9wtyfO_adHL2ZLXBJkfDQWEi30jIkg5Jla6r-0suTjwi5M6F02Eyx_LV8l_Jx2Joi_mddhNEaYmQlPr22ZarmFR46rcgWXuLy1A5LfbuLXQLGDW0zzLNNiZkElLZ1KVoZhTSSjT9u0KzCaH1LMAqDO7XsZMFtux82FwIZ4pfH_TXTdYxzYGNZZfkqhOY8TyS3X2BTg7Q4bBy4zwJgkiFnutEFhQRDBKLTa7nCRZc2H8chfwXiT54lWAaIPaYiB_CF1UDrsxNggxzf42hvb8kuIv5WwW2HNzZqeQaKuwwFnIPhLyrP7qqbhWV-Rp4t3mFEVeTV6xtNP9NXIamVFLM1b5LbUQsLWPeqKWS6DdyThc5XyJzajgtTUcXDPwZmh2KraX6zelM8MUJZHD4M9OcY27QoR1WGFpIjHU5-X2g2btRApQP5dydGnirJcOtrzXj6kpQuRImhWRXGG4-Abk-T857Pv7-KX8wLxcHOrgj59l0QPt_rZZdBUjmyzgZoJulT5knPovHrm5fZtju6Q1BSPFJjJw1NT5xAeVxR2HA9oK6DePvfwdhoLifQd9_eGyMsQ6nQOrKg5p0z2bLIBJH72d759OInuOwRlM-GcRGdR62HIK0n50ZpAvZAJCCWwSZqIeo7_zdzyft6QHQfz4JRrPE5JuGVJGjfSDRnvMtcQ0zpbK5ZCWdvGvgSETvEgEwAiSuJMdGpIFbgtvnuYUgrPnYGbglFX9OAmVlApTXd8TBNJ-7qhIGxATxqHDdvOlSH-pY2bAmlkw_zQIfVw0tqDOhhH0b6Y1bHmX3WyBo1Ro_t8X-zlX2I6aMwYWqgtOZeUCzR8PCGgQfebDyiCj_XR_Jl9eWgl9eCVVgVx6Q9V1wtf6oct2Ri8MaQJUs5id45_K7fUNlC-slQeGHPcIeratNZO2dk5SJxk6u6GmXeCNHNt0IZHVpLY2VBel_ZSNClhD_h5l5iXkctzApQpjbceO1qh7PqLWb677yTLPHYoAxJYQFTsek8b7e7BlS_0hDQlTM2w63TcdXOOEGroFE9UcrCtzckjTmec9arB0pdnv0",
+      "domain": "candidato.co.computrabajo.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nca",
+      "value": "cvp=100&cdet=True&cdst=True&cdft=True&hcl=False&lcvu=0001-01-01 00:00:00&cdvp=False&cddt=False",
+      "domain": ".co.computrabajo.com",
+      "path": "/",
+      "expires": 1812319388.199243,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ncac",
+      "value": "value=5F994206C96A72FB6F795CBC899CB044F55C37054D14B269",
+      "domain": ".co.computrabajo.com",
+      "path": "/",
+      "expires": 1831327388.199282,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uca",
+      "value": "i=1DE23E3E3EF9A0DF61373E686DCF3405&c=A1CEA5FF677FF99C61373E686DCF3405&e=4357DAC65663B905FDCD83C771B53F33F4B61E3E6AEE6F12&p=FCA35D9A335FE5BC9A567FE4DFD99F&n=Andres Camilo Gonzalez Velasquez&t=logos/candidates/2025/12/10/1753145247467thumbnail.jpeg&hc=false&nm=0",
+      "domain": ".co.computrabajo.com",
+      "path": "/",
+      "expires": 1812319388.199313,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AWSALB",
+      "value": "F8k/g1eHxw6x9MqHzZvc2Cl5yff2NsDAc6nYLjOtlAHMUQUfv5nfnirL2cYC0ENxtDmtVkJEuUFszQd6rc+mGrFB+bgyjy429yboK1hD4+9ZsGPJ0u80aSyLnkX9",
+      "domain": "candidato.co.computrabajo.com",
+      "path": "/",
+      "expires": 1797372188.947265,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBCORS",
+      "value": "F8k/g1eHxw6x9MqHzZvc2Cl5yff2NsDAc6nYLjOtlAHMUQUfv5nfnirL2cYC0ENxtDmtVkJEuUFszQd6rc+mGrFB+bgyjy429yboK1hD4+9ZsGPJ0u80aSyLnkX9",
+      "domain": "candidato.co.computrabajo.com",
+      "path": "/",
+      "expires": 1797372188.94733,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "trl",
+      "value": "E2CC816315A58B083801EDF18A9F4EC44945B8A083204DFF676BBE25ADBF2190A4C433236A9F0E30B0C2E9A315596DE8",
+      "domain": ".co.computrabajo.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_clsk",
+      "value": "wi85vj%5E1796767391863%5E3%5E0%5Es.clarity.ms%2Fcollect",
+      "domain": ".computrabajo.com",
+      "path": "/",
+      "expires": 1796853791,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

@@ -1,0 +1,991 @@
+{
+  "cookies": [
+    {
+      "name": "device",
+      "value": "ce93069ecafd7ca96a52f6044b9fcbe9",
+      "domain": "secure.indeed.com",
+      "path": "/auth",
+      "expires": 1828303211.581444,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sgtm_st_opt_out",
+      "value": "true",
+      "domain": ".indeed.com",
+      "path": "/g",
+      "expires": 1796770815.645406,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CTK",
+      "value": "1k9bqn1m6g1i9800",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1831327217.036933,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "INDEED_CSRF_TOKEN",
+      "value": "zG4dbrJaqkErov4x3o22zTAeG8Uu0W7I",
+      "domain": "co.indeed.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PPCC",
+      "value": "CO",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LANG",
+      "value": "es_CO",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PPDM",
+      "value": "\"my=https%3A%2F%2Fco.indeed.com\"",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SURF",
+      "value": "VFySE7wsHpeOQff9rYtQIUHMXk6IKFlm",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1797372011.581266,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "google_n",
+      "value": "SuSrq3HfLpShH7oV",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": 1797371989.106593,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "apple_n",
+      "value": "5ogJMVme3UYNbj7J",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": 1797371989.106606,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cflb",
+      "value": "02DiuEkMqaZjXZ1bKvdokdpYWhaTjKCEqTA6SZa7vfRQp",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": 1796849989.106623,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CTK",
+      "value": "1k9bqn1m6g1i9800",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "CrUpXck4t_DfqC08i4mqQ9WeecsdEFsps36IQg0zAlRjP5r5u0HPJMiM2sh0JGVp54jiYHOW4MzUNSxOJhJZhoud2pzuSr1CmqOOkgeWL2ExMHl6n6D9pK2qYV3AsSB50gQe3hgrH3mvhjTLOA_Nx8JcEpKYty1RoFJdc9kn_BZoTKwyC-aYJAqQwBBMQUFQFAKm3nhkRUBToFgYMbax0da_7GfprI3t_qKYvyNR3jWrDt65X146_7lcGxtnDD8GzCfTvJdVwUp0-uBZrWJoLPmDFj-cY95Y1XtMfyK9NVw",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1828303189.60959,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://indeed.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "_sp_ses.27f6",
+      "value": "*",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1796769017,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "e3pw2BD9i7lU8dX5nWnk42UC8eq3gaiQ90KPb9_dthQ-1796767189.6733718-1.0.1.1-.aStTexn2ERdkzjy6GTyZo8VNAokP5iiVqQcalqnpIZuL5eVbx4c8ioufu_UcP46T9E_E65D3xUwawX5n1QRkoExzPUCvhWJcoMz0Flwou2fSfju_14Xc62zQAA_mkPk",
+      "domain": ".t.indeed.com",
+      "path": "/",
+      "expires": 1796768989.785266,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://indeed.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "sp",
+      "value": "fd8e95f0-4437-492e-be1d-8b0e01f3d7af",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1828303217.342577,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ipqsd",
+      "value": "664589101570890900",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": 1828303190,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "OTZ",
+      "value": "8907720_76_76__76_",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1799359191,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "device_id_1796767191",
+      "value": "n5p9wFVLWl-1796767191",
+      "domain": ".secure.indeed.com",
+      "path": "/",
+      "expires": 1831327192.009844,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "NID",
+      "value": "CuACCAESkgIBktb8T-QqeIuMonoC7pASrkitNstsF2eWlc81D9CUu8awn4AHWDQ3_BJeAgKmaDZevJdZy-_Hi4rL2736ouS0Evw8hbPXYdOJ_sL7UjSPAOZ-rxSp2ow5N4hqoFylMsdVDm8nFl1HqtF5qi4KCC_tDIfMMm7gMp3FcdnDdUKnmesV3jsX0uNPtrUB3tlCJ4k5PHqU6IeNVJ_i5UXKeTFwlhWSnXPpJWVk4zeOmtuhJw3FLakCbsG00N3h67_2Lw3o_DPMvTBwpX-TcPHh4Rr9ETo4tZlO-AOWlxLU3vkxL1m3dJKCEyDhrh7c9BaRwg3cgR86XzYXIvOskuuyRpxKB-iwXhdg-NlhQqQ3ytLKSWtgKAEyRQFG1o4fTP9k-wvwfraIP_DuV7tw8na-S7qICubHlQtCgqSXJ2bHK-bxx35HySupLXCjbTSjo7QlvCoP6XVogEmD0rvzAQ",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1812578393.110193,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SID",
+      "value": "g.a000Fgn1S5v3X7KXF3_EJXZSF25v_Gk3fxIEUFlTMO8FZs47B4jd4SQOM1OgfyTn5s8yVpjPcgACgYKAaISARMSFQHGX2MiK41AVd8Jr4JdifY4hz1tuRoVAUF8yKryiPUtpD55efpjSLbw1abt0076",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327210.110264,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSID",
+      "value": "g.a000Fgn1S5v3X7KXF3_EJXZSF25v_Gk3fxIEUFlTMO8FZs47B4jdjlRZEcVhlzMjEKdbXbLykgACgYKAQISARMSFQHGX2MiI2T9SL3Mb8F0KnfngMUYHRoVAUF8yKoaG1TmgPy6cdZpILlneFtF0076",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327210.110284,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSID",
+      "value": "g.a000Fgn1S5v3X7KXF3_EJXZSF25v_Gk3fxIEUFlTMO8FZs47B4jdcsPy7Mlo62R6qyYLK8tvPwACgYKAcASARMSFQHGX2MimL2uwNtzbyb3eFJQmLXbNhoVAUF8yKqiE-BLiknjMf1MMV_fqu-10076",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327210.110297,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "HSID",
+      "value": "AFTHTCitg2corudeM",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327210.110345,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SSID",
+      "value": "A1d0Zwl4wcQeDcGio",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327210.110364,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "APISID",
+      "value": "0Hjr6sw2wBgMpRB-/AZxEAc3le_V20T21u",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327210.11038,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SAPISID",
+      "value": "9wcgDEhboYch_pds/AY8Q75F5t5XKoQBaD",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327210.110409,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PAPISID",
+      "value": "9wcgDEhboYch_pds/AY8Q75F5t5XKoQBaD",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327210.110458,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PAPISID",
+      "value": "9wcgDEhboYch_pds/AY8Q75F5t5XKoQBaD",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1831327210.110478,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__Host-GAPS",
+      "value": "1:En3GKTb2N-EBFKPf3FnaKzi2LnU70_3___6Is0Auhi4EQnTc_LSyXs_tu2OPMdahmxPSXAkHFHZ2BW0Iw_8ZAvaNIUEggQ:YFmKpCBTj3xljOrR",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327210.110505,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SMSV",
+      "value": "ADHTe-BE6GEZxjTPrdAltAXLV839kwg2-yVAC5dBh30XQP7Ztf9eFHxlndr4FJidZ7AHQS3s9m1AqX38OtsAAQ6BTT7d5tQdn-9ngy7Z5pg8IBek_sHnJio",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327210.110523,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LSID",
+      "value": "s.CO|s.youtube:g.a000Fgn1SxGMmMuouGD9Bc6v1oJp5QK5hFTmA7ejG-D1HZTEtJ0KOckhCwvwjd67avf7Q7eHRgACgYKAf8SARMSFQHGX2MiMajcfcHlPwX5TqP8pEJ1pxoVAUF8yKolJXKAOeRlgQD8272Jae2L0076",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327210.213185,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-1PLSID",
+      "value": "s.CO|s.youtube:g.a000Fgn1SxGMmMuouGD9Bc6v1oJp5QK5hFTmA7ejG-D1HZTEtJ0KMB0tkgXn7w73lsAlNbljtwACgYKAZQSARMSFQHGX2Mi0g26wdAPzlyKbekj15WPJhoVAUF8yKowp5GYcaC6IACibzDq15le0076",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327210.213274,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-3PLSID",
+      "value": "s.CO|s.youtube:g.a000Fgn1SxGMmMuouGD9Bc6v1oJp5QK5hFTmA7ejG-D1HZTEtJ0KDJXo8nBgf-3KYt7PJWjtigACgYKAaASARMSFQHGX2MiMC71MN6ASSM5zUSo-f0pHRoVAUF8yKq2S3gI9M5ppApVWg5qqpeD0076",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327210.213334,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ACCOUNT_CHOOSER",
+      "value": "AFx_qI5-cVxhxsGPVzWoGOzU0yp1ZDDygX3yfflmrgofzB1vvkRSxUCjYA26Qfz0OUfmGxvILIgD6kBrECouaAsk5RQCfRCa6YHhj73iwGw7KT-rQS2LXKTislw1nteFhKYU_KWQGIYN",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1831327210.213357,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSIDTS",
+      "value": "sidts-CjUBnJZzailAMUeXwLW1nP_fL_EkgkQ-FY-VvuHO_VgZwlIWGFy5E9wqL4_L0KHPFunI94uxgBAA",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1828303210.432176,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSIDTS",
+      "value": "sidts-CjUBnJZzailAMUeXwLW1nP_fL_EkgkQ-FY-VvuHO_VgZwlIWGFy5E9wqL4_L0KHPFunI94uxgBAA",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1828303210.432238,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "HSID",
+      "value": "AYKrTtIxT-QLcB3HE",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327210.432254,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SSID",
+      "value": "AakpVYMb4euP4E0BC",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327210.432266,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "APISID",
+      "value": "0Hjr6sw2wBgMpRB-/AZxEAc3le_V20T21u",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327210.432277,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SAPISID",
+      "value": "9wcgDEhboYch_pds/AY8Q75F5t5XKoQBaD",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327210.432288,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PAPISID",
+      "value": "9wcgDEhboYch_pds/AY8Q75F5t5XKoQBaD",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327210.432299,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PAPISID",
+      "value": "9wcgDEhboYch_pds/AY8Q75F5t5XKoQBaD",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327210.43231,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SID",
+      "value": "g.a000Fgn1S5v3X7KXF3_EJXZSF25v_Gk3fxIEUFlTMO8FZs47B4jd4SQOM1OgfyTn5s8yVpjPcgACgYKAaISARMSFQHGX2MiK41AVd8Jr4JdifY4hz1tuRoVAUF8yKryiPUtpD55efpjSLbw1abt0076",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327210.432321,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSID",
+      "value": "g.a000Fgn1S5v3X7KXF3_EJXZSF25v_Gk3fxIEUFlTMO8FZs47B4jdjlRZEcVhlzMjEKdbXbLykgACgYKAQISARMSFQHGX2MiI2T9SL3Mb8F0KnfngMUYHRoVAUF8yKoaG1TmgPy6cdZpILlneFtF0076",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327210.432332,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSID",
+      "value": "g.a000Fgn1S5v3X7KXF3_EJXZSF25v_Gk3fxIEUFlTMO8FZs47B4jdcsPy7Mlo62R6qyYLK8tvPwACgYKAcASARMSFQHGX2MimL2uwNtzbyb3eFJQmLXbNhoVAUF8yKqiE-BLiknjMf1MMV_fqu-10076",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1831327210.432343,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "HSID",
+      "value": "AYKrTtIxT-QLcB3HE",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327210.648269,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SSID",
+      "value": "AakpVYMb4euP4E0BC",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327210.648327,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "APISID",
+      "value": "0Hjr6sw2wBgMpRB-/AZxEAc3le_V20T21u",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327210.648345,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SAPISID",
+      "value": "9wcgDEhboYch_pds/AY8Q75F5t5XKoQBaD",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327210.64836,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PAPISID",
+      "value": "9wcgDEhboYch_pds/AY8Q75F5t5XKoQBaD",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327210.648377,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PAPISID",
+      "value": "9wcgDEhboYch_pds/AY8Q75F5t5XKoQBaD",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327210.648394,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "NID",
+      "value": "CuwBCAESngEBktb8T4pt47iHrNBQIvjQVo98oGv59xoY7BaQfteTUaIFaQpx3uC_5fhQCgUhOH82uoYqUWY9fJzSeTcDErfWoOiQcqKNEmaqltT9S2L6wXzxa2wVe8eTPus_kDVhVtNSGSzjonyDyv0q3E6G9XMN7PJSH-qqWy9tZW7VtuMzlfDF72h6umvutR95il4y1lk0B0Syr0z-52p2j_VDgygBMkUBRtaOH7YayZcN250BSIC4p3RaHrMfHLwGHqBw3qAYIr7O6Rj5s0ZubXO7aq5paihJOVDhLL6PJgNA6_Qna54SfsVrlQc",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1812578410.648411,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SID",
+      "value": "g.a000Fgn1S5v3X7KXF3_EJXZSF25v_Gk3fxIEUFlTMO8FZs47B4jd4SQOM1OgfyTn5s8yVpjPcgACgYKAaISARMSFQHGX2MiK41AVd8Jr4JdifY4hz1tuRoVAUF8yKryiPUtpD55efpjSLbw1abt0076",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327210.648436,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSID",
+      "value": "g.a000Fgn1S5v3X7KXF3_EJXZSF25v_Gk3fxIEUFlTMO8FZs47B4jdjlRZEcVhlzMjEKdbXbLykgACgYKAQISARMSFQHGX2MiI2T9SL3Mb8F0KnfngMUYHRoVAUF8yKoaG1TmgPy6cdZpILlneFtF0076",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327210.648453,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSID",
+      "value": "g.a000Fgn1S5v3X7KXF3_EJXZSF25v_Gk3fxIEUFlTMO8FZs47B4jdcsPy7Mlo62R6qyYLK8tvPwACgYKAcASARMSFQHGX2MimL2uwNtzbyb3eFJQmLXbNhoVAUF8yKqiE-BLiknjMf1MMV_fqu-10076",
+      "domain": ".google.com.co",
+      "path": "/",
+      "expires": 1831327210.648473,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1796767190709,\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1796767190709}",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": 1812319211,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SIDCC",
+      "value": "APD_SKF9efl63QhMx4MmRsg5xaKTIAZps6niF1kliZkg6UaiOdSu_1eN77NREErCXIqO4z3h",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1828303211.354482,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-1PSIDCC",
+      "value": "APD_SKG4ZSJCt5PoouS7byKolgTiQwahs546lHBAT19luxSiwwc0WIMnhu8lnFlN-IW8KQ5nUg",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1828303211.354546,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSIDCC",
+      "value": "APD_SKE_5IOXc9n7g4X7C3UDVP78U9C8UxDrT8aw4rDEJVJkqkbeHca-LyAlVFO_IUc7eQoZxg",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1828303211.354564,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SOCK",
+      "value": "\"wp1wPfUm5ZiAx3j0mhsHjOuB-YU=\"",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1799359211.581384,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SHOE",
+      "value": "\"a-swmsNnccdZ7mVyLvfkKRGPZa2B7zGW3dYYSw6JiOktR9ZhqoxKKylQ_cjzhSshac4fui-gO3q45erdEFTxcLtHEjs7qSE4uWfX6dvTToiQ_WkE6r6dG9saaYR4a80fns5uUEEmCNpWWZd9xeUhDNbH\"",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1799359211.581404,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rememberMe",
+      "value": "55767ef747c57b3ae3472ec0511199eded87098bcd4be26f59e91e189992ad79ac4d04666541c0f34b1c51ec108d56fcb75a881b6e9ec3656273cb3cd142f84cd8676c0b95aad299",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": 1804543211.581422,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "gopfc",
+      "value": "1",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1828303211.581531,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "jsopfc",
+      "value": "1",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1828303211.581545,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cflb",
+      "value": "0H28utX7tp7DL7qFbt1bYoDFuCP62qUT2hK6aBzg12c",
+      "domain": "authentication-session-manager.indeed.com",
+      "path": "/",
+      "expires": 1796850011.917246,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "XSRF-TOKEN",
+      "value": "4611aeb4-0e3c-4ec2-8456-40798482e30a",
+      "domain": "secure.indeed.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-PassportAuthProxy-BearerToken",
+      "value": "eyJraWQiOiI2NGNjZmE4Ni04M2NhLTRhOTUtOTNjZC1lMjAyOThhMTBiNzkiLCJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiJ9.eyJzdWIiOiJ1c2VyOjQwNjZjZTZlNDg1NDg0MjkiLCJhY3QiOnsic3ViIjoiYXBwOmE5NjYyYWU4ZTI1OTM0OTc3NmFjNTcwYzk0ODUwMGZiY2JlMzYwZmI2YmNmNGNiOGMxODg5MjcwMDA5YjVkZDIiLCJhdXRoZW50aWNhdGVkIjp0cnVlLCJmaXJzdF9wYXJ0eSI6ImVtcGxveWVyQmFja2VuZEZvckZyb250ZW5kLmluZGVlZC5jb20iLCJhcHBfYWNjb3VudCI6ImQwMjk5ZmFmZmY5Mzk2MDgifSwiYXpwIjoiYTk2NjJhZThlMjU5MzQ5Nzc2YWM1NzBjOTQ4NTAwZmJjYmUzNjBmYjZiY2Y0Y2I4YzE4ODkyNzAwMDliNWRkMiIsInNjb3BlIjoiam9iX3NlZWtlci5wcm9maWxlLndyaXRlIGVtcGxveWVyLmpvYi5vcmdhbmljdHJhZmZpYy5yZWFkIGpvYl9zZWVrZXIuY29tcGFueS5kZXRhaWxzLnJlYWQgam9iX3NlZWtlci5qb2JzLnNlYXJjaCBlbXBsb3llcl9hY2Nlc3MgYWNjb3VudC5zZXR0aW5ncy5wYXNza2V5cy53cml0ZSBhY2NvdW50LnNldHRpbmdzLmVtYWlsLndyaXRlIGFjY291bnQuc2V0dGluZ3Muc2VjdXJpdHkucmVhZCBhY2NvdW50LnNldHRpbmdzLnJlYWQgam9iX3NlZWtlci5tZXNzYWdpbmcgZW1wbG95ZXIuYWlfc2NyZWVuaW5nIGFjY291bnQuc2V0dGluZ3MucGFzc3dvcmQud3JpdGUgam9iX3NlZWtlci5zdXBwb3J0LmNhc2UuY3JlYXRlIGpvYl9zZWVrZXIuYXBwbHkgb2ZmbGluZV9hY2Nlc3Mgam9iX3NlZWtlci5wcm9maWxlLnJlYWQgam9iX3NlZWtlci53ZWIuc2VhcmNoIGpvYl9zZWVrZXIucmVzdW1lLnJlYWQgYWNjb3VudC5zZXR0aW5ncy50d29fZmFjdG9yX2F1dGgud3JpdGUiLCJpc3MiOiJodHRwczovL3NlY3VyZS5pbmRlZWQuY29tIiwiZXhwIjoxNzk2NzcwODEyLCJpYXQiOjE3OTY3NjcyMTJ9.lWIFIPd1wp0MpO_NqFNJHgwxaWGPwpAhQfzyJzMAKfksjZwDl_yuBc1nlj7zRcisB7G462NynpzILhjx9Bq-Nw",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1828303212.363377,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-PassportAuthProxy-RefreshToken",
+      "value": "-7bO2pytPtY",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1799359210.363409,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-PassportAuthProxy-OauthHMAC",
+      "value": "wDU4v9hlwtAaLgpNr03MbETGr4Kh+z3yeKmLQ5+BbOU=",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1828303212.363427,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-PassportAuthProxy-OauthExpires",
+      "value": "1796770812",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1828303212.36344,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PPID",
+      "value": "eyJraWQiOiI2NGNjZmE4Ni04M2NhLTRhOTUtOTNjZC1lMjAyOThhMTBiNzkiLCJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiJ9.eyJzdWIiOiI0MDY2Y2U2ZTQ4NTQ4NDI5IiwibGFzdF9hdXRoX3RpbWUiOjE3OTY3NjcyMTEwMDAsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJwaG9uZV9zY29wZSI6W10sImF1dGgiOiJnb29nbGUiLCJjcmVhdGVkIjoxNjQ2MTAyNTQxMDAwLCJpc3MiOiJodHRwczovL3NlY3VyZS5pbmRlZWQuY29tIiwibGFzdF9hdXRoX2xldmVsIjoiU1RST05HIiwibG9nX3RzIjoxNzk2NzY3MjExMDAwLCJhcmJfYWNwdCI6ZmFsc2UsImF1ZCI6WyJjMWFiOGYwNGYiLCJhOTY2MmFlOGUyNTkzNDk3NzZhYzU3MGM5NDg1MDBmYmNiZTM2MGZiNmJjZjRjYjhjMTg4OTI3MDAwOWI1ZGQyIl0sInBob25lX3ZlcmlmaWVkIjp0cnVlLCJhenAiOiJjMWFiOGYwNGYiLCJyZW1fbWUiOmZhbHNlLCJwaG9uZV9udW1iZXIiOiIrMTQzODUyNjg2NDEiLCJleHAiOjE3OTY3NzA4MTIsImlhdCI6MTc5Njc2NzIxMiwiZW1haWwiOiJrbmFtZWxlc3MyN0BnbWFpbC5jb20ifQ.2_Iwvh8KXYRUPSSPrkna1Dy8uf74UP3FdjwzfFH5DHQweanqQ6yMhKf19mZpLBZ9eBPPLTkw3Rk2gTRHpwGkLw",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1828303212.363454,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "JSESSIONID",
+      "value": "node0vp1viv78oxqstyhaln6xl0j42346814.node0",
+      "domain": "co.indeed.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "indeed_rcc",
+      "value": "CTK",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1831327212.76902,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CF_rtbis_highrequestvolumeips_account_moderation_tog",
+      "value": "1",
+      "domain": "co.indeed.com",
+      "path": "/",
+      "expires": 1797976812.769163,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CF_rtbis_nonadblockbrowserswithnointeractions_account_moderation_tog",
+      "value": "1",
+      "domain": "co.indeed.com",
+      "path": "/",
+      "expires": 1797976812.769176,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_cfuvid",
+      "value": "oJPdyiL58lpCvvIFJ4EJ9R2F23v0.mX7CoMaX6OTvnE-1796767212.5799413-1.0.1.1-QiArwqAgxQJKoQIPB13ezPzIu_lqrxzCJiCy3Ecq5bM",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "jobseeker_homepage_last_visit",
+      "value": "1796767212862",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1797976813.079522,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "UD",
+      "value": "LA=1796767212:CV=1796767212:TS=1796767212:SG=1ed51b7dbf227fe5f3ba474d12a8f588",
+      "domain": "co.indeed.com",
+      "path": "/",
+      "expires": 1831327213.079595,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CSRF",
+      "value": "kQph8EjlZuAtGz9P2nAgUUy9dZccRUzF",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LV",
+      "value": "LA=1796767212:CV=1796767212:TS=1796767212",
+      "domain": "co.indeed.com",
+      "path": "/",
+      "expires": 1831327215.133207,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "pt",
+      "value": "v2:ed5be8d36a073919a2f8f667fb9cc23801414e42a1ca89575b5f06eddfefd64c|21c57b88c5f5fcf351a8e34b2216a672d2e84371f2728568bf1c01e1227ae4d7",
+      "domain": ".ispot.tv",
+      "path": "/",
+      "expires": 1831327213.993263,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "indeed_rcc",
+      "value": "LV:CTK:UD",
+      "domain": "co.indeed.com",
+      "path": "/",
+      "expires": 1831327215.133069,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "Vslgu5VWpTXasAQYT0jXrKofXKQrC8Fz3Kh8cflpDxA-1796767214.1791313-1.0.1.1-4lVZ122Zuu8v6m26aRxR4xlfbLxJq__gzIUGiITuEL0hQs6ZBl_LxkST28xST9WA5o0ixpL5ID2yPih32utx1RGRhndoD4P0zNDd24VpeZoJfCpScBb.yV0qDHscSySL",
+      "domain": ".sgtm.indeed.com",
+      "path": "/",
+      "expires": 1796769014.30638,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://indeed.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "__cf_bm",
+      "value": "uIbVESSIBvlmYTCetSn.whpuhp4K9hSB9nGSJZahKq4-1796767214.5000837-1.0.1.1-kbVYs_saiTF_EZ0Z6ZH_j.UPGk04otsuJvWo3jRIfLUS3T9MUJ3XHmoTy2zZi1.4iQodCQD1RyW_l2RE7NsBPBXSFZMnR.681.rOFr9QpkE1aatvUEB_0YrkOHQOZb4N",
+      "domain": ".encserv.indeed.com",
+      "path": "/",
+      "expires": 1796769014.624736,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://indeed.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "__cf_bm",
+      "value": "l1rl78JBlsO_yF7T1YB5._XnINq8DQr_kYcZiGZIhGw-1796767214.7625575-1.0.1.1-Zw5TncCEZbWr0LItc_53nfY5mdm1bd3kl4_aqelUhs.mBWAKQ6T5qKBCkAxF7U1MdDCh52dlKb_3UIRpizpqB7doW69K4rvHPrbTwXfOr36.oRcCvf_WKgLKO10At7fG",
+      "domain": ".apis.indeed.com",
+      "path": "/",
+      "expires": 1796769014.938238,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://indeed.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "_ga_LYNT3BTHPG",
+      "value": "GS2.1.s1796767214$o1$g0$t1796767214$j60$l1$h1267168175",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1831327215.478556,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.940348864.1796767215",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1831327215.479061,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "FPID",
+      "value": "FPID2.2.HpX6Dg0C7amXmiezAzNvq9swKZl%2Ff3wP%2FBYMhi%2BD2Ds%3D.1796767215",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1831327215.645344,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "FPLC",
+      "value": "tb8vIDJ0P0eRLbBHrfjdky04KePztGZDdHnQVOFEjI5%2Bt0TrIoFQKmsRsFhh0SQL5ksmItLLUB1yZ2hNqrpO1w1NYCilGLPI3OS8Zx5aww%2FSLp6ysTALMbYGOcSxkQ%3D%3D",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1796839215.645392,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AT_LV",
+      "value": "CV=1796767216",
+      "domain": "myjobs.indeed.com",
+      "path": "/",
+      "expires": 1831327217.297027,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_sp_id.27f6",
+      "value": "0c7c8873-8cbf-4b77-a75c-ef03b5aeb067.1796767190.1.1796767217..8635a87b-c1cd-4959-9d7f-eaf60a04ab10..e6509aba-c23e-488a-af94-8f61d5e71f3f.1796767189694.4",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1831327217.077055,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "AjEUm4FSktkLRMOVpjQ3sNnjLz16cq9DVCHgG8YTpSo-1796767217.215385-1.0.1.1-xAt4hAdrWO8YzXRN0nhOU2e4EjQTze7bwE2pzujD0yRjbGvdIvSftluZqD2v3oKanPOyrPneBXQ_Rh28WLJVRW52bHQlgn0N4yY__y0sHhnXFQMgrdpJSlzbipoYW36CnapHfpMWObSczcD6OfjY9tNXZ5vXNxuKAcooesswdh4",
+      "domain": ".indeed.com",
+      "path": "/",
+      "expires": 1796769017.342636,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://indeed.com",
+      "_crHasCrossSiteAncestor": false
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://myjobs.indeed.com",
+      "localStorage": [
+        {
+          "name": "snowplowOutQueue_sp1",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "origin": "https://secure.indeed.com",
+      "localStorage": [
+        {
+          "name": "snowplowOutQueue_sp1",
+          "value": "[]"
+        },
+        {
+          "name": "pass_ipqs_cache",
+          "value": "{\"timestamp\":1796767192010,\"data\":{\"ipqs\":true,\"ipqsrid\":\"n5p9wFVLWl\",\"ipqsdid\":\"40c8379802123c16815609327819670a09268b62f73b7bf9071e237536a7131a\",\"ipqsguid\":\"4d43e0326559b859de1d14911f0a47c5d18d9628656e4de10fee1a6ce4670b7c\",\"ipqsguidc\":75,\"ipqsfr\":100}}"
+        },
+        {
+          "name": "device_id",
+          "value": "n5p9wFVLWl-1796767191"
+        }
+      ]
+    },
+    {
+      "origin": "https://co.indeed.com",
+      "localStorage": [
+        {
+          "name": "snowplowOutQueue_sp1",
+          "value": "[]"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gtg_load_status\":{\"status\":2,\"expires\":1796853615466}}"
+        },
+        {
+          "name": "newJobCountCache",
+          "value": "{}"
+        }
+      ]
+    }
+  ]
+}
