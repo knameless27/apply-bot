@@ -122,6 +122,8 @@ cv/*
 # Environments
 env.json
 .env
+.env.*
+!.env.example
 .venv
 env/
 venv/
@@ -160,5 +162,10 @@ cython_debug/
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
 
-data/cv_output/*
-data/sessions/*
+data/cv_output/
+data/sessions/
+data/logs/
+data/*.db
+data/*.db-*
+*.sqlite
+*.sqlite3

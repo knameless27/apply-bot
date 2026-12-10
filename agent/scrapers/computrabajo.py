@@ -256,32 +256,38 @@ class ComputrabajoScraper(BaseScraper):
                 result["message"] = "Computrabajo indicates this offer was already applied to"
                 return result
 
-            apply_btn = await page.query_selector(
-                'span[shortcut-apply-ac][data-href-offer-apply], '
-                'a.btn_apply, button.btn_apply, '
-                '[class*="apply"], [id*="apply"], '
-                'a:has-text("Aplicar"), button:has-text("Aplicar"), '
-                'a:has-text("Postularme"), button:has-text("Postularme")'
-            )
+            apply_btn = await self._first_visible(page, [
+                'span[shortcut-apply-ac][data-href-offer-apply]',
+                'a.btn_apply, button.btn_apply',
+                'a:has-text("Aplicar"), button:has-text("Aplicar")',
+                'a:has-text("Postularme"), button:has-text("Postularme")',
+                '[class*="apply"], [id*="apply"]',
+            ])
             if not apply_btn:
                 result["message"] = "Computrabajo: no apply button found"
                 return result
 
-            await apply_btn.click()
+            await apply_btn.click(timeout=8000)
             await asyncio.sleep(2)
 
-            # Upload resume if prompted
-            for _ in range(6):
+            # Advance only visible controls. The portal may open a modal or render
+            # a multi-step form without changing the URL.
+            for step in range(8):
                 content = await page.content()
                 if self._detect_captcha(content):
                     result["needs_manual"] = True
                     result["message"] = "CAPTCHA during application"
                     return result
 
-                if any(phrase in content.lower() for phrase in [
-                    "postulación enviada", "aplicación enviada",
-                    "ya te postulaste", "ya aplicaste",
-                    "application sent", "applied",
+                lower = content.lower()
+                if any(phrase in lower for phrase in [
+                    "postulación enviada", "postulacion enviada",
+                    "aplicación enviada", "aplicacion enviada",
+                    "ya te postulaste", "ya aplicaste", "application sent",
+                ]) or await self._is_visible(page, [
+                    '[data-testid*="application-success"]',
+                    '[class*="application-success"]',
+                    '[class*="postulation-success"]',
                 ]):
                     result["success"] = True
                     result["message"] = "Application submitted on Computrabajo"
@@ -299,24 +305,51 @@ class ComputrabajoScraper(BaseScraper):
                     result["needs_manual"] = True
                     return result
 
-                for selector in [
-                    'button[type="submit"]',
-                    'button:has-text("Enviar")',
-                    'button:has-text("Postularme")',
-                    'button:has-text("Continuar")',
+                btn = await self._first_visible(page, [
+                    'button:has-text("Enviar")', 'button:has-text("Postularme")',
+                    'button:has-text("Continuar")', 'button:has-text("Siguiente")',
+                    'button:has-text("Confirmar")', 'button[type="submit"]',
                     'input[type="submit"]',
-                ]:
-                    btn = await page.query_selector(selector)
-                    if btn:
-                        await btn.click()
-                        await asyncio.sleep(1.5)
-                        break
-                else:
-                    result["message"] = "Could not advance Computrabajo form"
+                ])
+                if not btn:
+                    result["message"] = (
+                        "Could not advance Computrabajo form "
+                        f"(step {step + 1}: no visible submit/continue control)"
+                    )
                     return result
+                await btn.click(timeout=8000)
+                try:
+                    await page.wait_for_load_state("domcontentloaded", timeout=2500)
+                except Exception:
+                    pass
+                await asyncio.sleep(1)
 
-            result["message"] = "Reached max steps without confirmation"
+            result["message"] = "Reached 8 visible form steps without submission confirmation"
         except Exception as exc:
             result["message"] = str(exc)
             log.error("Computrabajo apply error: %s", exc)
         return result
+
+    @staticmethod
+    async def _first_visible(page: Page, selectors: list[str]):
+        for selector in selectors:
+            elements = await page.query_selector_all(selector)
+            for element in elements:
+                try:
+                    if await element.is_visible() and await element.is_enabled():
+                        return element
+                except Exception:
+                    continue
+        return None
+
+    @staticmethod
+    async def _is_visible(page: Page, selectors: list[str]) -> bool:
+        for selector in selectors:
+            elements = await page.query_selector_all(selector)
+            for element in elements:
+                try:
+                    if await element.is_visible():
+                        return True
+                except Exception:
+                    continue
+        return False

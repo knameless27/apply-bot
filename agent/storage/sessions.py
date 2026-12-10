@@ -11,6 +11,8 @@ from __future__ import annotations
 
 import json
 import logging
+import os
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
@@ -25,11 +27,23 @@ class SessionManager:
     def __init__(self, sessions_dir: Path) -> None:
         self.dir = sessions_dir
         self.dir.mkdir(parents=True, exist_ok=True)
+        try:
+            self.dir.chmod(0o700)
+        except OSError:
+            log.warning("Could not restrict permissions on session directory")
+
+    @staticmethod
+    def _validate_platform(platform: str) -> str:
+        if platform not in SUPPORTED:
+            raise ValueError(f"Unsupported session platform: {platform}")
+        return platform
 
     def session_path(self, platform: str) -> Path:
+        self._validate_platform(platform)
         return self.dir / f"{platform}.json"
 
     def meta_path(self, platform: str) -> Path:
+        self._validate_platform(platform)
         return self.dir / f"{platform}.meta.json"
 
     # ── Read ──────────────────────────────────────────────────────────────────
@@ -64,13 +78,30 @@ class SessionManager:
 
     def save_storage_state(self, platform: str, state: dict) -> None:
         """Persist a Playwright storage state dict to disk."""
-        self.session_path(platform).write_text(json.dumps(state, indent=2))
+        target = self.session_path(platform)
+        fd, temp_name = tempfile.mkstemp(prefix=f".{platform}-", dir=self.dir)
+        try:
+            os.fchmod(fd, 0o600)
+            with os.fdopen(fd, "w", encoding="utf-8") as temp_file:
+                json.dump(state, temp_file, indent=2)
+                temp_file.flush()
+                os.fsync(temp_file.fileno())
+            os.replace(temp_name, target)
+            target.chmod(0o600)
+        finally:
+            if os.path.exists(temp_name):
+                os.unlink(temp_name)
         meta = {
             "platform": platform,
             "status": "saved",
             "saved_at": datetime.now(timezone.utc).isoformat(),
         }
-        self.meta_path(platform).write_text(json.dumps(meta, indent=2))
+        meta_path = self.meta_path(platform)
+        meta_path.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+        try:
+            meta_path.chmod(0o600)
+        except OSError:
+            log.warning("Could not restrict permissions on session metadata")
         log.info("Session saved for %s", platform)
 
     def delete_session(self, platform: str) -> bool:
